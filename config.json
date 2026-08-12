@@ -1,0 +1,54 @@
+{
+  "chain": "ethereum",
+  "chain_id": 1,
+  "protocol": "uniswap_v3",
+  "pool": "0x88e6a0c2ddd26feeb64f039a2c41296fcb3f5640",
+  "fee_tier": 500,
+  "tokens": {
+    "base": {
+      "symbol": "USDC",
+      "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48"
+    },
+    "quote": {
+      "symbol": "WETH",
+      "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2"
+    }
+  },
+  "portfolio_pct": "0.10",
+  "max_exposure_pct": "0.10",
+  "stop_loss_pct": "0.10",
+  "max_slippage_bps": 50,
+  "force_action": "",
+  "attestations": {
+    "pool": {
+      "status": "VERIFIED",
+      "fingerprint": "d5c04b688fe6cd07810d4beb5c45d179ffcb22e8b3ac3e75e7ac8eaef6e030bb"
+    },
+    "tokens": {
+      "status": "VERIFIED",
+      "fingerprint": "9aee92cf530c9114926a73962b57de67b2d0bc19019076e40a412a8c550901aa"
+    },
+    "yield_source": {
+      "status": "VERIFIED",
+      "fingerprint": "24ba4054853373bf7211d474c9f93c7b6f04abffafd17e0e4df31ae5c4bdb867"
+    }
+  },
+  "token_funding": [
+    {
+      "symbol": "USDC",
+      "address": "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48",
+      "amount": "200",
+      "amount_type": "usd"
+    },
+    {
+      "symbol": "WETH",
+      "address": "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2",
+      "amount": "200",
+      "amount_type": "usd"
+    }
+  ],
+  "anvil_funding": {
+    "0xa0b86991c6218b36c1d19d4a2e9eb0ce3606eb48": "10000",
+    "0xc02aaa39b223fe8d0a0e5c4f27ead9083c756cc2": "5"
+  }
+}

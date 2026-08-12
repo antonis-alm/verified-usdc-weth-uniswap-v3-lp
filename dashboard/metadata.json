@@ -1,0 +1,5 @@
+{
+  "display_name": "Immutable USDC/WETH Uniswap V3 LP",
+  "description": "Read-only status for the exact Ethereum USDC/WETH Uniswap V3 0.05% pool with close-only exits.",
+  "icon": "🔒"
+}
